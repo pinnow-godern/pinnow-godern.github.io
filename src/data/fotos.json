@@ -17,6 +17,39 @@
    1024
   ]
  },
+ "/fotos/boote-godern.jpg": {
+  "width": 940,
+  "height": 528,
+  "breiten": [
+   480,
+   940
+  ]
+ },
+ "/fotos/dorfstrasse.jpg": {
+  "width": 2000,
+  "height": 1500,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "/fotos/feuerwehr-fahrzeuge.jpg": {
+  "width": 600,
+  "height": 236,
+  "breiten": [
+   480,
+   600
+  ]
+ },
+ "/fotos/feuerwehr.jpg": {
+  "width": 600,
+  "height": 379,
+  "breiten": [
+   480,
+   600
+  ]
+ },
  "/fotos/flugplatz.jpg": {
   "width": 1920,
   "height": 1067,
@@ -42,6 +75,22 @@
    480,
    960,
    1600
+  ]
+ },
+ "/fotos/jugendfeuerwehr.jpg": {
+  "width": 940,
+  "height": 625,
+  "breiten": [
+   480,
+   940
+  ]
+ },
+ "/fotos/kirche-winter.jpg": {
+  "width": 940,
+  "height": 705,
+  "breiten": [
+   480,
+   940
   ]
  },
  "/fotos/kirche.jpg": {
@@ -78,6 +127,14 @@
    1600
   ]
  },
+ "/fotos/orgel.jpg": {
+  "width": 940,
+  "height": 423,
+  "breiten": [
+   480,
+   940
+  ]
+ },
  "/fotos/petermaennchen.jpg": {
   "width": 950,
   "height": 1052,
@@ -102,6 +159,14 @@
    480,
    960,
    1600
+  ]
+ },
+ "/fotos/salon-heike.jpg": {
+  "width": 940,
+  "height": 705,
+  "breiten": [
+   480,
+   940
   ]
  },
  "/fotos/see-godern.jpg": {
@@ -129,6 +194,22 @@
    480,
    960,
    1024
+  ]
+ },
+ "/fotos/senioren-musik.jpg": {
+  "width": 640,
+  "height": 440,
+  "breiten": [
+   480,
+   640
+  ]
+ },
+ "/fotos/spielplatz-godern.jpg": {
+  "width": 800,
+  "height": 451,
+  "breiten": [
+   480,
+   800
   ]
  },
  "/fotos/weg.jpg": {

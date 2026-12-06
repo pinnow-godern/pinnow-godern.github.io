@@ -5,6 +5,10 @@ order: 30
 teaser: Seniorennachmittage in Pinnow und Godern, Singgemeinschaft, Weihnachtsfeier mit über 100 Gästen. Mit der Seniorenbeauftragten der Gemeinde.
 verwandt: [beauftragte, gesundheit]
 status: entwurf
+bild: /fotos/senioren-musik.jpg
+bildnachweis: "© Gemeinde Pinnow"
+bildlink: "https://www.gemeinde-pinnow.de"
+hero: false
 ---
 Seniorenarbeit gibt es in Pinnow seit der Wende. Damals nahm eine Gruppe Frauen sie in die Hand. 2018 berief die Gemeinde eine Seniorenbeauftragte, aus den Helferinnen wurde das Organisationsteam **Gruppe 50plus**.
 

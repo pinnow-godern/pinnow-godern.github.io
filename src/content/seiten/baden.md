@@ -3,13 +3,13 @@ title: Baden am Goderner Strand
 bereich: zu-gast
 order: 10
 teaser: Badestelle am Pinnower See mit Kiosk, Wiese und klarem Wasser. Dazu stille Badestellen am Waldufer.
-bild: /fotos/see-godern.jpg
-bildnachweis: "Rosentod · gemeinfrei"
-bildlink: https://commons.wikimedia.org/wiki/File:Pinnower_See_retouched.jpg
 geo: "53.6190,11.5395"
 fakten: ["Kiosk täglich 12–19 Uhr", "Sommerferien 11–20 Uhr"]
 verwandt: [pinnower-see, anreise]
 status: entwurf
+bild: /fotos/see-godern.jpg
+bildnachweis: "Wolfried Paetzold, Bundesarchiv · CC BY-SA 3.0 de"
+bildlink: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0502-020,_Pinnower_See,_CDU-B%C3%BCrgermeisterin,_Gemeindeschwester.jpg"
 ---
 Der Goderner Strand ist die Badestelle der Gemeinde am Pinnower See. Das Wasser ist klar, der See Trinkwasserschutzgebiet, Motorboote gibt es keine. Ein Saisonparkplatz liegt am Ortsrand.
 

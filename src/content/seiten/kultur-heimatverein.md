@@ -3,11 +3,11 @@ title: Kultur und Feste
 bereich: dorfleben
 order: 20
 teaser: Kino in Pinnow, Zeitreise mit der Dorfchronistin, Pinnower Ohrenschmaus, Sommergalerie, Strandfest und der lebendige Adventskalender.
-bild: /fotos/kirche2.jpg
-bildnachweis: "Elusive Elements Photography · CC BY-SA 3.0"
-bildlink: https://commons.wikimedia.org/wiki/File:2011_Kirche_in_Pinnow_Germany_-_panoramio.jpg
 verwandt: [dorfkirche, senioren]
 status: entwurf
+bild: /fotos/orgel.jpg
+bildnachweis: "© Förderverein Pinnower Orgel e.V."
+bildlink: "https://www.gemeinde-pinnow.de"
 ---
 ## Kultur- und Heimatverein Pinnow e. V.
 

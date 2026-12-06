@@ -5,6 +5,9 @@ order: 40
 teaser: Kita Petermännchen, Spielplätze in Pinnow und Godern, Kinder- und Jugendfeuerwehr, Sportverein und eine Beauftragte, die zuhört.
 verwandt: [kita-schule, feuerwehr]
 status: entwurf
+bild: /fotos/spielplatz-godern.jpg
+bildnachweis: "© AKTIVE Pinnow-Godern"
+bildlink: "https://www.gemeinde-pinnow.de"
 ---
 - **Kita Petermännchen** der Diakonie, siehe [Kita & Schule](/buergerinfo/kita-schule/)
 - **Spielplatz Godern**, 2020 erneuert

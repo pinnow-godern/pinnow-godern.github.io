@@ -5,6 +5,9 @@ order: 50
 teaser: Die Gemeindezeitung erscheint dreimal im Jahr. Dorfgeschehen, Vereine, Beiträge aus der Bürgerschaft. Archiv seit 2010.
 verwandt: [beauftragte]
 status: entwurf
+bild: /fotos/kirche-winter.jpg
+bildnachweis: "© Gemeinde Pinnow"
+bildlink: "https://www.gemeinde-pinnow.de"
 ---
 Die Pinnower Petermännchen-Post berichtet über das Dorfgeschehen und die Vereine und druckt Beiträge aus der Bürgerschaft. Sie erscheint dreimal im Jahr. Beiträge gern an [medienbeauftragter@gemeinde-pinnow.de](mailto:medienbeauftragter@gemeinde-pinnow.de).
 
