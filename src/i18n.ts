@@ -12,6 +12,8 @@ export const other = (lang: Lang): Lang => (lang === 'en' ? 'de' : 'en');
 export const home = (lang: Lang) => (lang === 'en' ? '/en/' : '/');
 export const url = (lang: Lang, key: Pfad, slug?: string) =>
   `${lang === 'en' ? '/en' : ''}/${pfade[lang][key]}/${slug ? `${slug}/` : ''}`;
+// Kartenseite: eigener Navigationspunkt, kein Bereich mit Unterseiten.
+export const karteUrl = (lang: Lang) => (lang === 'en' ? '/en/map/' : '/karte/');
 export const pfadEn = (key: Pfad) => pfade.en[key];
 export const keyFromEn = (p: string) => (Object.keys(pfade.en) as Pfad[]).find((k) => pfade.en[k] === p)!;
 
@@ -25,7 +27,7 @@ export const ui = {
     description: 'Pinnow und Godern am Pinnower See bei Schwerin: Aktuelles, Termine, Vereine, Geschichte, Natur und Bürgerservice.',
     mainNav: 'Hauptnavigation', quickNav: 'Schnellnavigation', areas: 'Bereiche', legalNav: 'Rechtliches',
     service: 'Bürgerservice', serviceTab: 'Service', allService: 'Alle Bürgerinfos', more: 'Mehr', start: 'Start',
-    emergency: 'Notrufe', emergencyShort: 'Notrufe', install: 'Als App installieren', installIos: 'In Safari unten auf „Teilen“ tippen, dann „Zum Home-Bildschirm“.', installMac: 'In Safari im Menü „Ablage“ auf „Zum Dock hinzufügen“ klicken.', installOther: 'Im Browser-Menü „App installieren“ oder „Zum Startbildschirm hinzufügen“ wählen.', switchTo: 'English version', switchShort: 'EN',
+    emergency: 'Notrufe', emergencyShort: 'Notrufe', map: 'Karte', mapTitle: 'Karte von Pinnow und Godern', mapIntro: 'Alle Orte auf einen Blick: Sehenswertes, Essen, Übernachten, Vereine und Betriebe. Antippen öffnet die Seite.', mapAll: 'Große Karte mit allen Orten →', install: 'Als App installieren', installIos: 'In Safari unten auf „Teilen“ tippen, dann „Zum Home-Bildschirm“.', installMac: 'In Safari im Menü „Ablage“ auf „Zum Dock hinzufügen“ klicken.', installOther: 'Im Browser-Menü „App installieren“ oder „Zum Startbildschirm hinzufügen“ wählen.', switchTo: 'English version', switchShort: 'EN',
     municipality: 'Gemeinde im', district: 'Landkreis Ludwigslust-Parchim', photos: 'Fotos: Nachweis je Seite', siteBy: 'Website: © Welf Wustlich',
     legal: 'Impressum', privacy: 'Datenschutz',
     photo: 'Foto', call: 'Anrufen', route: 'Route', website: 'Website', email: 'E-Mail', inVillage: 'im Ort', nearby: 'in der Nähe',
@@ -39,7 +41,7 @@ export const ui = {
     description: 'Pinnow and Godern on Lake Pinnow near Schwerin: news, events, clubs, history, nature and local services.',
     mainNav: 'Main navigation', quickNav: 'Quick navigation', areas: 'Sections', legalNav: 'Legal',
     service: 'Residents', serviceTab: 'Service', allService: 'All resident services', more: 'More', start: 'Home',
-    emergency: 'Emergency numbers', emergencyShort: 'Emergency', install: 'Install as app', installIos: 'In Safari, tap “Share”, then “Add to Home Screen”.', installMac: 'In Safari, choose “File” → “Add to Dock”.', installOther: 'In your browser menu, choose “Install app” or “Add to Home screen”.', switchTo: 'Deutsche Version', switchShort: 'DE',
+    emergency: 'Emergency numbers', emergencyShort: 'Emergency', map: 'Map', mapTitle: 'Map of Pinnow and Godern', mapIntro: 'All places at a glance: sights, food, places to stay, clubs and businesses. Tap a point to open its page.', mapAll: 'Full map with all places →', install: 'Install as app', installIos: 'In Safari, tap “Share”, then “Add to Home Screen”.', installMac: 'In Safari, choose “File” → “Add to Dock”.', installOther: 'In your browser menu, choose “Install app” or “Add to Home screen”.', switchTo: 'Deutsche Version', switchShort: 'DE',
     municipality: 'Municipality in the', district: 'District of Ludwigslust-Parchim', photos: 'Photos: credited per page', siteBy: 'Website: © Welf Wustlich',
     legal: 'Legal notice', privacy: 'Privacy',
     photo: 'Photo', call: 'Call', route: 'Directions', website: 'Website', email: 'Email', inVillage: 'in the village', nearby: 'nearby',

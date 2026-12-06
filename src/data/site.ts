@@ -12,6 +12,8 @@ export const site = {
   claim: 'Am Pinnower See',
   url: 'https://pinnow-godern.github.io',
   description: 'Pinnow und Godern am Pinnower See bei Schwerin: Aktuelles, Termine, Vereine, Geschichte, Sagen, Natur und Bürgerservice.',
+  // Ortsmitte für Karten (weißer Punkt mit Namen) und Routenlinks.
+  dorf: { name: 'Pinnow', geo: [53.6024, 11.5475] as [number, number] },
   amt: { name: 'Amt Crivitz', url: 'https://www.amt-crivitz.de' },
 };
 
