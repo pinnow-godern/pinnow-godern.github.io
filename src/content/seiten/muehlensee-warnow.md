@@ -16,4 +16,4 @@ Kanufahrer kommen von Godern über Mühlensee und Mühlenbach bis auf die Warnow
 
 Zu Fuß führt ein Rundweg von Pinnow über Petersberg und Augustenhof an der Warnow entlang, über den Fluss, vorbei an Neu Godern, Mühlensee und Binnensee zurück. Seitenwege führen zum Hilligensee und zum Muschelwitzer See.
 
-Quellen: Amt Crivitz, Ortsporträt Godern; ich-geh-wandern.de; outdooractive.
+Quellen: [Amt Crivitz, Ortsporträt Godern](https://www.amt-crivitz.de/unsere-gemeinden/pinnow/); [ich-geh-wandern.de](https://www.ich-geh-wandern.de); [outdooractive](https://www.outdooractive.com).

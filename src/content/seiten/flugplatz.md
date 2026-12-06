@@ -19,4 +19,4 @@ Segelfliegen und große Flugschauen zogen jedes Jahr Tausende an. 1977 fand hier
 
 Gastflüge und Ausbildung: [fliegerclub-pinnow.de](https://www.fliegerclub-pinnow.de/). Rund um den Platz liegt das [NSG Trockenhänge am Petersberg](/entdecken/trockenhaenge/).
 
-Quellen: Wikipedia „Flugplatz Pinnow“; Nordkurier „Seit 1956 in der Luft“; Vereinschronik.
+Quellen: [Wikipedia „Flugplatz Pinnow“](https://de.wikipedia.org/wiki/Flugplatz_Pinnow); [Nordkurier „Seit 1956 in der Luft“](https://www.nordkurier.de); [Vereinschronik](https://www.fliegerclub-pinnow.de).

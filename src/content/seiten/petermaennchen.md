@@ -29,4 +29,4 @@ Seit 2001 trägt die Gemeinde das Petermännchen im Wappen. Die Kita heißt „P
 
 Mehr Geschichten: [Sagen](/entdecken/sagen/).
 
-Quellen: NNN „Legenden rund um den Petersberg“; Landeshauptstadt Schwerin; Wikipedia „Petermännchen (Schwerin)“.
+Quellen: [NNN „Legenden rund um den Petersberg“](https://www.nnn.de); [Landeshauptstadt Schwerin](https://www.schwerin.de); [Wikipedia „Petermännchen (Schwerin)“](https://de.wikipedia.org/wiki/Petermännchen_(Schwerin)).

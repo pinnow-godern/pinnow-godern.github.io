@@ -40,4 +40,4 @@ Der Goderner Kreis Kunstverein zeigt jeden Sommer Bilder seiner Mitglieder, seit
 - Lichterwoche und **Lebendiger Adventskalender**: vom 1. bis 24. Dezember öffnet jeden Abend eine Familie in Pinnow und eine in Godern ihr Fenster
 - Seniorenweihnachtsfeier im Bürgerhaus
 
-Quelle: Gemeinde-App [gemeinde-pinnow.de](https://gemeinde-pinnow.orts.app), Stand Dezember 2026.; Amt Crivitz (Strandfest); goderner-kreis.de.
+Quelle: Gemeinde-App [gemeinde-pinnow.de](https://gemeinde-pinnow.orts.app), Stand Dezember 2026; [Amt Crivitz (Strandfest)](https://www.amt-crivitz.de/unsere-gemeinden/pinnow/); [goderner-kreis.de](https://www.goderner-kreis.de).

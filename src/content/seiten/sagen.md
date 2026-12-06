@@ -32,4 +32,4 @@ Aus Godern: Die Krötenjungfrau von der Fischerinsel · Der Teufel in der Mühle
 
 Nachzulesen bei Erika und Jürgen Borchardt: *Zwei Kahnschnecken voller Gold. Sagengeschichten aus Pinnow, Godern und Raben Steinfeld* und *Sagenhafte Orte um den Schweriner See*.
 
-Quellen: myheimat „Steinerner Tisch“; Kulturverein Sagenland MV; Edition digital (Inhaltsverzeichnis Borchardt); Zeno.org (Bartsch).
+Quellen: [myheimat „Steinerner Tisch“](https://www.myheimat.de); [Kulturverein Sagenland MV](https://www.sagenlandev.de); [Edition digital (Inhaltsverzeichnis Borchardt)](https://www.edition-digital.de); [Zeno.org (Bartsch)](https://www.zeno.org).

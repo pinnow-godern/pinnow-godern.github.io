@@ -26,4 +26,4 @@ Im Frühjahr besetzen Kraniche unter lautem Trompeten ihre Nistplätze. Kiebitze
 
 Die Winterlinde neben der Goderner Mühle steht seit 1939 unter Schutz. Ihr Stamm misst rund 5,80 Meter.
 
-Quellen: Amt Crivitz, Ortsporträts Pinnow und Godern.
+Quellen: [Amt Crivitz, Ortsporträts Pinnow und Godern](https://www.amt-crivitz.de/unsere-gemeinden/pinnow/).

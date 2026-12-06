@@ -35,4 +35,4 @@ Nach 1990 setzt Godern auf Eigenheime, Kleingewerbe und Tourismus. 1993 pflanzt 
 
 Strand- und Dorffest im Sommer, Osterfeuer mit Feuerwehrball, Feuerwehrwettkämpfe. Viele Jahre lang zeigte der Goderner Kreis hier seine Sommergalerie, seit 2021 hängt sie in der Pinnower Dorfkirche.
 
-Quellen: Amt Crivitz, Ortsporträt Godern (Text der früheren Seite godern-online.de); Kirchspiel Pinnow (Edition digital).
+Quellen: [Amt Crivitz, Ortsporträt Godern](https://www.amt-crivitz.de/unsere-gemeinden/pinnow/) (Text der früheren Seite godern-online.de); [Kirchspiel Pinnow (Edition digital)](https://www.edition-digital.de).

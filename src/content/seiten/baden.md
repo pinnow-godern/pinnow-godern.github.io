@@ -26,4 +26,4 @@ Geöffnet ab Mitte April täglich 12 bis 19 Uhr, in den Sommerferien 11 bis 20 U
 - Im Sommer: Dorf- und Strandfest mit Beachvolleyball, Streetbasketball und Kanurennen.
 - Eine Arbeitsgruppe der Gemeinde kümmert sich seit 2022 um die Zukunft des Goderner Strands.
 
-Quelle: Gemeinde-App [gemeinde-pinnow.de](https://gemeinde-pinnow.orts.app); pinnow-godern.de (Arbeitsgruppe Goderner Strand, 2022).
+Quelle: Gemeinde-App [gemeinde-pinnow.de](https://gemeinde-pinnow.orts.app); [pinnow-godern.de](https://www.pinnow-godern.de) (Arbeitsgruppe Goderner Strand, 2022).

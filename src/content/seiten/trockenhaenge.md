@@ -19,4 +19,4 @@ Das Problem sind Birken und Kiefern, die anfliegen und die offene Heide zuwachse
 
 Ein schöner Weg durch beide Teilflächen: Rundweg vom Flugplatz über Mühlensee, Neu Godern und die Warnow, siehe [Wandern & Rad](/entdecken/wandern-rad/).
 
-Quellen: Wikipedia „Trockenhänge am Petersberg“; Stiftung Umwelt- und Naturschutz MV.
+Quellen: [Wikipedia „Trockenhänge am Petersberg“](https://de.wikipedia.org/wiki/Naturschutzgebiet_Trockenhänge_am_Petersberg); [Stiftung Umwelt- und Naturschutz MV](https://www.stun-mv.de).

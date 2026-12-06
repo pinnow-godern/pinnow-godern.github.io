@@ -20,4 +20,4 @@ bildlink: "https://www.gemeinde-pinnow.de"
 
 Christin Leschien vertritt seit November 2024 die Interessen der Kinder und Jugendlichen in der Gemeinde und berät die Gemeindevertretung. [christin.leschien@web.de](mailto:christin.leschien@web.de) · 0160 5643639
 
-Quelle: Gemeinde-App [gemeinde-pinnow.de](https://gemeinde-pinnow.orts.app), Stand Dezember 2026.; pinnow-godern.de (Spielplatz Godern, 2020).
+Quelle: Gemeinde-App [gemeinde-pinnow.de](https://gemeinde-pinnow.orts.app), Stand Dezember 2026; [pinnow-godern.de](https://www.pinnow-godern.de) (Spielplatz Godern, 2020).

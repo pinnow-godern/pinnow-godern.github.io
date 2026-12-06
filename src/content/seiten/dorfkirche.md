@@ -27,4 +27,4 @@ Die Kirche ist ein frühgotischer Backsteinbau. Der Turm ist der älteste Teil, 
 
 Zur evangelisch-lutherischen Kirchengemeinde Pinnow gehören auch die Kirchen in Görslow, Sukow und Vorbeck. Gottesdienste, Konzerte („Pinnower Ohrenschmaus“) und die Sommergalerie des Goderner Kreises: [kirchengemeinde-pinnow.de](https://www.kirchengemeinde-pinnow.de/).
 
-Quellen: Amt Crivitz, Kirche Pinnow; Kirchengemeinde Pinnow; nmz zur neuen Orgel.
+Quellen: [Amt Crivitz, Kirche Pinnow](https://www.amt-crivitz.de/unsere-gemeinden/pinnow/); [Kirchengemeinde Pinnow](https://www.kirchengemeinde-pinnow.de); [nmz zur neuen Orgel](https://www.nmz.de).

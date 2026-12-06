@@ -36,4 +36,4 @@ Die Geschichte Goderns steht auf einer eigenen Seite: [Godern](/entdecken/godern
 - Walter Ammoser u. a.: *Ortsfamilienbuch Kirchspiel Pinnow bei Schwerin 1793–1918*, Kirchengemeinde Pinnow
 - Erika und Jürgen Borchardt: *Zwei Kahnschnecken voller Gold. Sagengeschichten aus Pinnow, Godern und Raben Steinfeld*
 
-Quellen: [Amt Crivitz, Ortsporträt Pinnow](https://amt-crivitz.verwaltungsportal.eu), Wikipedia „Pinnow (bei Schwerin)“, Kirchspiel Pinnow (Edition digital).
+Quellen: [Amt Crivitz, Ortsporträt Pinnow](https://amt-crivitz.verwaltungsportal.eu), [Wikipedia „Pinnow (bei Schwerin)“](https://de.wikipedia.org/wiki/Pinnow_(bei_Schwerin)), [Kirchspiel Pinnow (Edition digital)](https://www.edition-digital.de).

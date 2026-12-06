@@ -24,4 +24,4 @@ GPS-Tracks und Beschreibungen: [ich-geh-wandern.de](https://www.ich-geh-wandern.
 
 Der Kultur- und Heimatverein Pinnow bietet einen historischen Spaziergang durchs Dorf, naturkundliche Radwanderungen und botanische Wanderungen an. Termine unter [Aktuelles](/aktuelles/).
 
-Quellen: ich-geh-wandern.de; outdooractive; Kultur- und Heimatverein Pinnow.
+Quellen: [ich-geh-wandern.de](https://www.ich-geh-wandern.de); [outdooractive](https://www.outdooractive.com); [Kultur- und Heimatverein Pinnow](/dorfleben/kultur-heimatverein/).

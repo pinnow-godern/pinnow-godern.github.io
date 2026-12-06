@@ -30,4 +30,4 @@ Im Mittelalter war der See als Fischgewässer begehrt. 1481 wurde er an die Herr
 - Kanu und Ruderboot erlaubt, Motorboote nicht
 - Rundweg um den See, rund 10 Kilometer, siehe [Wandern & Rad](/entdecken/wandern-rad/)
 
-Quellen: Wikipedia „Pinnower See (Sternberger Seenlandschaft)“; Managementplan FFH-Gebiet Pinnower See (StALU Westmecklenburg); Amt Crivitz; myheimat.
+Quellen: [Wikipedia „Pinnower See (Sternberger Seenlandschaft)“](https://de.wikipedia.org/wiki/Pinnower_See_(Sternberger_Seenlandschaft)); [Managementplan FFH-Gebiet Pinnower See (StALU Westmecklenburg)](https://www.stalu-mv.de/wm/); [Amt Crivitz](https://www.amt-crivitz.de/unsere-gemeinden/pinnow/); [myheimat](https://www.myheimat.de).
