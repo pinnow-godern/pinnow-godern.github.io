@@ -1,0 +1,40 @@
+---
+import Bild from './Bild.astro';
+// Eintrag für Gäste: Foto (falls vorhanden), Kurztext, Aktionen Anrufen · Route · Website.
+import { foto } from '../data/site';
+import { ui, tx, type Lang } from '../i18n';
+interface Props { o: any; lang?: Lang; compact?: boolean }
+const { lang = 'de', compact = false } = Astro.props;
+const d = Astro.props.o.data;
+const u = ui[lang];
+const st = u.status as Record<string, string>;
+const bild = foto(d.bild);
+// Ohne Foto: ruhige Fläche mit Symbol je Typ, damit alle Kacheln gleich hoch sind.
+const symbol = ({ unterkunft: '⌂', gastronomie: '✻', ausflug: '✦', gewerbe: '⚒' } as Record<string, string>)[d.typ] ?? '✦';
+const tel = d.telefon?.replace(/[^\d+]/g, '');
+const [lat, lon] = (d.geo ?? '').split(',').map((x: string) => x.trim());
+const route = d.geo ? `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=16/${lat}/${lon}` : d.adresse ? `https://www.openstreetmap.org/search?query=${encodeURIComponent(d.adresse)}` : undefined;
+const branche = tx(lang, d, 'branche');
+const kurz = tx(lang, d, 'kurz');
+---
+<div class={compact ? 'card compact' : 'card'} id={Astro.props.o.id}>
+  {compact ? null : bild
+    ? <div class="pic hasbg"><Bild p={bild} />
+        {d.bildnachweis && <a class="credit" href={d.bildlink} rel="license noopener">{u.photo}: {d.bildnachweis}</a>}
+      </div>
+    : <div class="pic none same">{symbol}</div>}
+  <div class="body">
+    {!compact && <span class={`tag ${d.lage === 'Umgebung' ? 'weit' : ''}`}>{d.lage === 'Umgebung' ? (d.ort ? `${u.nearby} · ${d.ort}` : u.nearby) : u.inVillage}</span>}
+    {compact && branche && <span class="eyebrow">{branche}</span>}
+    <h3>{tx(lang, d, 'name')} {d.status !== 'fertig' && <span class={`badge ${d.status}`}>{st[d.status]}</span>}</h3>
+    {!compact && branche && <div class="meta">{branche}</div>}
+    {kurz && <p>{kurz}</p>}
+    {d.adresse && <p class="meta adr">{d.adresse}</p>}
+    <div class="actions">
+      {tel && <a class="primary" href={`tel:${tel}`}>{u.call}</a>}
+      {route && <a href={route}>{u.route}</a>}
+      {d.web && <a href={d.web}>{u.website}</a>}
+      {d.email && <a href={`mailto:${d.email}`}>{u.email}</a>}
+    </div>
+  </div>
+</div>

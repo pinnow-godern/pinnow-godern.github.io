@@ -1,0 +1,203 @@
+---
+import Bild from '../components/Bild.astro';
+// Startseite als Schaufenster: das Dorf erzählen, nicht verwalten. Services liegen in der Navigation.
+import Base from '../layouts/Base.astro';
+import Termin from '../components/Termin.astro';
+import { getCollection } from 'astro:content';
+import { site, fmtDate, foto } from '../data/site';
+import { url, home, other, tx, ui, type Lang } from '../i18n';
+import { seitenPaare, newsPaare } from '../data/paare';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const u = ui[lang];
+const { deZuEn } = await seitenPaare();
+const news2 = await newsPaare();
+// Link auf eine Themenseite per deutscher ID, in der aktuellen Sprache.
+const seite = (bereich: 'entdecken' | 'zu-gast', id: string) => url(lang, bereich, lang === 'en' ? deZuEn.get(id) : id);
+
+const T = {
+  de: {
+    eyebrow: 'Am Pinnower See · seit 1265',
+    hero: 'Zwei Dörfer an einem klaren See. Steilufer mit Buchenwald, zwei Inseln, der Petersberg mit seinem Hausgeist und eine Kirche aus dem 14. Jahrhundert.',
+    ctaDiscover: 'Entdecken', ctaVisit: 'Zu Gast sein',
+    welcome: 'Willkommen',
+    big: 'Pinnow und Godern liegen zehn Kilometer südöstlich von Schwerin, zwischen Pinnower See, Mühlensee und Warnow.',
+    stats: [['1265', 'erste Erwähnung'], ['16 m', 'tief ist der See'], ['2', 'Inseln im See'], ['52 %', 'Landschaftsschutz']],
+    f1Eyebrow: 'Sage', f1H: 'Das Petermännchen wohnt im Petersberg',
+    f1P: 'Der Schlossgeist von Schwerin soll im Petersberg als Schmied gearbeitet haben. Ein unterirdischer Gang führe unter den Seen hindurch bis ins Schloss. Seit 2001 steht er im Gemeindewappen.',
+    f1Btn: 'Zum Petermännchen', f1Btn2: 'Alle Sagen',
+    f2Eyebrow: 'Natur', f2H: 'Der Pinnower See',
+    f2P: 'Drei mal zwei Kilometer, bis zu 16 Meter tief, Trinkwasserschutzgebiet ohne Motorboote. Fischerwerder und Flakenwerder liegen mitten im See. Baden am Goderner Strand.',
+    f2Btn: 'Zum See',
+    villageEyebrow: 'Sehenswert', villageH: 'Kirche, Strand und Segelflieger',
+    m1: ['Dorfkirche Pinnow', 'Frühgotischer Backstein, Altar um 1490, neue Orgel 2022.'],
+    m2: ['Goderner Strand', 'Badestelle mit Kiosk am Pinnower See.'],
+    m3: ['Flugplatz Pinnow', 'Segelflug am Petersberg seit 1956.'],
+    natureEyebrow: 'Natur', natureH: 'Kranich, Eisvogel, Seeadler',
+    natureP: 'Trockenhänge mit Ginsterheide am Petersberg, Wiesen an Mühlenbach und Warnow, Buchenwald am Seeufer. Mehr als die Hälfte der Gemeinde steht unter Landschaftsschutz.',
+    natureStats: [['44 ha', 'NSG Trockenhänge'], ['10 km', 'Rundweg um den See']],
+    natureBtn: 'Natur entdecken', hikeBtn: 'Wandern & Rad',
+    histEyebrow: 'Geschichte', histH: 'Über 750 Jahre am See',
+    timeline: [['1265', 'Pinnow erstmals erwähnt'], ['1376', 'Godern als „Gudeware“'], ['1956', 'Flugplatz am Petersberg'], ['2012', 'Eine Gemeinde']],
+    histLink: 'Die ganze Geschichte →',
+    visitEyebrow: 'Zu Gast', visitH: 'Ankommen am Wasser',
+    visitP: 'Baden in Godern, Mittagstisch im Gasthaus Petersberg, Padel und Übernachten in Pinnow. Schwerin ist zwölf Minuten entfernt.',
+    food: 'Essen & Trinken', visitBtn: 'Zu Gast in Pinnow',
+    lifeEyebrow: 'Dorfleben', lifeH: 'Hier ist was los',
+    events: 'Termine', allEvents: 'Alle Termine →', newsH: 'Neues aus der Gemeinde',
+  },
+  en: {
+    eyebrow: 'On Lake Pinnow · since 1265',
+    hero: 'Two villages on a clear lake. Steep beech-wooded shores, two islands, the Petersberg with its goblin and a 14th-century church.',
+    ctaDiscover: 'Discover', ctaVisit: 'Plan your visit',
+    welcome: 'Welcome',
+    big: 'Pinnow and Godern lie ten kilometres south-east of Schwerin, between Lake Pinnow, the Mühlensee and the river Warnow.',
+    stats: [['1265', 'first mentioned'], ['16 m', 'lake depth'], ['2', 'islands in the lake'], ['52%', 'protected landscape']],
+    f1Eyebrow: 'Legend', f1H: 'The Petermännchen lives in the Petersberg',
+    f1P: 'The ghost of Schwerin Castle is said to have worked as a smith inside the Petersberg, with a tunnel under the lakes to the castle. He has been on the municipal coat of arms since 2001.',
+    f1Btn: 'The Petermännchen', f1Btn2: 'All legends',
+    f2Eyebrow: 'Nature', f2H: 'Lake Pinnow',
+    f2P: 'Three by two kilometres, up to 16 metres deep, a drinking-water reserve without motor boats. Two wooded islands in the middle. Swim at Godern beach.',
+    f2Btn: 'The lake',
+    villageEyebrow: 'Sights', villageH: 'Church, beach and gliders',
+    m1: ['Pinnow village church', 'Early Gothic brick, altar c. 1490, new organ 2022.'],
+    m2: ['Godern beach', 'Bathing spot with kiosk on Lake Pinnow.'],
+    m3: ['Pinnow airfield', 'Gliding at the Petersberg since 1956.'],
+    natureEyebrow: 'Nature', natureH: 'Crane, kingfisher, sea eagle',
+    natureP: 'Dry heath slopes at the Petersberg, meadows along the Mühlenbach and Warnow, beech woods on the lake shore. More than half the municipality is protected landscape.',
+    natureStats: [['44 ha', 'nature reserve'], ['10 km', 'walk around the lake']],
+    natureBtn: 'Explore nature', hikeBtn: 'Hiking & cycling',
+    histEyebrow: 'History', histH: 'More than 750 years by the lake',
+    timeline: [['1265', 'Pinnow first recorded'], ['1376', 'Godern as “Gudeware”'], ['1956', 'Airfield at the Petersberg'], ['2012', 'One municipality']],
+    histLink: 'The full story →',
+    visitEyebrow: 'Visit', visitH: 'Arrive by the water',
+    visitP: 'Swim at Godern, lunch at Gasthaus Petersberg, padel and a bed in Pinnow. Schwerin is twelve minutes away.',
+    food: 'Food & drink', visitBtn: 'Visit Pinnow',
+    lifeEyebrow: 'Village life', lifeH: 'There’s always something going on',
+    events: 'Events', allEvents: 'All events →', newsH: 'Local news',
+  },
+}[lang];
+
+const now = new Date();
+const termine = (await getCollection('termine')).filter((t) => t.data.status !== 'fehlt' && (t.data.ende ?? t.data.start) >= now)
+  .sort((a, b) => a.data.start.valueOf() - b.data.start.valueOf()).slice(0, 3);
+// Meldungen: auf Englisch nur die übersetzten, Datum aus der deutschen Fassung.
+const deNews = (await getCollection('news', (n) => !n.data.draft)).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const enNews = lang === 'en' ? await getCollection('newsEn') : [];
+const news = (lang === 'en'
+  ? deNews.filter((n) => news2.deZuEn.has(n.id)).map((n) => {
+      const e = enNews.find((x) => x.id === news2.deZuEn.get(n.id))!;
+      return { href: url('en', 'aktuelles', e.id), title: e.data.title, date: n.data.date };
+    })
+  : deNews.map((n) => ({ href: url('de', 'aktuelles', n.id), title: n.data.title, date: n.data.date }))).slice(0, 3);
+const vereine = (await getCollection('vereine')).sort((a, b) => a.data.name.localeCompare(b.data.name, 'de'));
+const hotels = await getCollection('orte', (o) => (o.data.typ === 'unterkunft' || o.data.typ === 'gastronomie') && o.data.lage === 'im Ort');
+const visit = url(lang, 'zu-gast');
+---
+<Base lang={lang} alt={home(other(lang))}>
+  <section class="hero hasbg"><Bild p="/fotos/pinnower-see.jpg" sizes="100vw" prio />
+    <div class="wrap">
+      <div class="eyebrow">{T.eyebrow}</div>
+      <h1>{site.name}</h1>
+      <p>{T.hero}</p>
+      <div class="hero-cta">
+        <a class="btn" href={url(lang, 'entdecken')}>{T.ctaDiscover}</a>
+        <a class="btn ghost" href={visit}>{T.ctaVisit}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap intro">
+    <div class="eyebrow">{T.welcome}</div>
+    <p class="big">{T.big}</p>
+    <div class="stats">
+      {T.stats.map(([n, l]) => <div><b>{n}</b><span>{l}</span></div>)}
+    </div>
+  </section>
+
+  <section class="wrap feature">
+    <div class="feature-img hasbg"><Bild p="/fotos/petermaennchen.jpg" sizes="(max-width: 760px) 100vw, 50vw" /></div>
+    <div>
+      <div class="eyebrow">{T.f1Eyebrow}</div>
+      <h2>{T.f1H}</h2>
+      <p>{T.f1P}</p>
+      <div class="hero-cta"><a class="btn dark" href={seite('entdecken', 'petermaennchen')}>{T.f1Btn}</a><a class="btn" style="border:1.5px solid var(--wald)" href={seite('entdecken', 'sagen')}>{T.f1Btn2}</a></div>
+    </div>
+  </section>
+
+  <section class="wrap feature rev">
+    <div class="feature-img hasbg"><Bild p="/fotos/see-insel.jpg" sizes="(max-width: 760px) 100vw, 50vw" /></div>
+    <div>
+      <div class="eyebrow">{T.f2Eyebrow}</div>
+      <h2>{T.f2H}</h2>
+      <p>{T.f2P}</p>
+      <div class="hero-cta"><a class="btn dark" href={seite('entdecken', 'pinnower-see')}>{T.f2Btn}</a></div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="eyebrow">{T.villageEyebrow}</div>
+    <h2 style="margin-top:.3rem">{T.villageH}</h2>
+    <div class="mosaic">
+      <a href={seite('entdecken', 'dorfkirche')} class="hasbg"><Bild p="/fotos/kirche.jpg" sizes="(max-width: 760px) 100vw, 66vw" /><div><h3>{T.m1[0]}</h3><p>{T.m1[1]}</p></div></a>
+      <a href={seite('zu-gast', 'baden')} class="hasbg"><Bild p="/fotos/see-ufer.jpg" sizes="(max-width: 760px) 100vw, 33vw" /><div><h3>{T.m2[0]}</h3><p>{T.m2[1]}</p></div></a>
+      <a href={seite('entdecken', 'flugplatz')} class="hasbg"><Bild p="/fotos/flugplatz.jpg" sizes="(max-width: 760px) 100vw, 33vw" /><div><h3>{T.m3[0]}</h3><p>{T.m3[1]}</p></div></a>
+    </div>
+  </section>
+
+  <section class="band hasbg"><Bild p="/fotos/nebel.jpg" sizes="100vw" />
+    <div class="wrap">
+      <div class="eyebrow">{T.natureEyebrow}</div>
+      <h2>{T.natureH}</h2>
+      <p>{T.natureP}</p>
+      <div class="stats">{T.natureStats.map(([n, l]) => <div><b>{n}</b><span>{l}</span></div>)}</div>
+      <div class="hero-cta"><a class="btn" href={seite('entdecken', 'natur')}>{T.natureBtn}</a><a class="btn ghost" href={seite('entdecken', 'wandern-rad')}>{T.hikeBtn}</a></div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="eyebrow">{T.histEyebrow}</div>
+    <h2 style="margin-top:.3rem">{T.histH}</h2>
+    <div class="timeline">
+      {T.timeline.map(([j, s]) => <div><b>{j}</b><span>{s}</span></div>)}
+    </div>
+    <p style="margin-top:1.5rem"><a href={seite('entdecken', 'geschichte')}>{T.histLink}</a></p>
+  </section>
+
+  <section class="wrap feature">
+    <div class="feature-img hasbg"><Bild p="/fotos/see-godern.jpg" sizes="(max-width: 760px) 100vw, 50vw" /></div>
+    <div>
+      <div class="eyebrow">{T.visitEyebrow}</div>
+      <h2>{T.visitH}</h2>
+      <p>{T.visitP}</p>
+      <div class="chips">{hotels.map((h) => <a href={visit}>{tx(lang, h.data, 'name')}</a>)}<a href={`${visit}#gastronomie`}>{T.food}</a></div>
+      <div class="hero-cta"><a class="btn dark" href={visit}>{T.visitBtn}</a></div>
+    </div>
+  </section>
+
+  <section class="bg-soft section" style="margin-top:2rem">
+    <div class="wrap">
+      <div class="eyebrow">{T.lifeEyebrow}</div>
+      <h2 style="margin-top:.3rem">{T.lifeH}</h2>
+      <div class="chips">{vereine.map((v) => <a href={`${url(lang, 'dorfleben')}#${v.id}`}>{tx(lang, v.data, 'name')}</a>)}</div>
+      <div class="split">
+        {termine.length > 0 && (
+          <div>
+            <h3>{T.events}</h3>
+            <div class="list">{termine.map((t) => <Termin t={t} lang={lang} />)}</div>
+            <p><a href={url(lang, 'aktuelles')}>{T.allEvents}</a></p>
+          </div>
+        )}
+        {news.length > 0 && (
+          <aside class="aside">
+            <h3>{T.newsH}</h3>
+            {news.map((n) => (
+              <a href={n.href}>{n.title}<br /><small style="color:var(--muted)">{fmtDate(n.date, undefined, lang)}</small></a>
+            ))}
+          </aside>
+        )}
+      </div>
+    </div>
+  </section>
+</Base>

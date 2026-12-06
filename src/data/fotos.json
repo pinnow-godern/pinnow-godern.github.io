@@ -1,0 +1,143 @@
+{
+ "/fotos/altarbild-flor.jpg": {
+  "width": 1920,
+  "height": 2277,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "/fotos/biberburg.jpg": {
+  "width": 1024,
+  "height": 768,
+  "breiten": [
+   480,
+   960,
+   1024
+  ]
+ },
+ "/fotos/flugplatz.jpg": {
+  "width": 1920,
+  "height": 1067,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "/fotos/godern-meilenstein.jpg": {
+  "width": 1536,
+  "height": 2048,
+  "breiten": [
+   480,
+   960,
+   1536
+  ]
+ },
+ "/fotos/godern-wegweiser.jpg": {
+  "width": 1920,
+  "height": 1082,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "/fotos/kirche.jpg": {
+  "width": 800,
+  "height": 600,
+  "breiten": [
+   480,
+   800
+  ]
+ },
+ "/fotos/kirche2.jpg": {
+  "width": 800,
+  "height": 629,
+  "breiten": [
+   480,
+   800
+  ]
+ },
+ "/fotos/morgen.jpg": {
+  "width": 1920,
+  "height": 1280,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "/fotos/nebel.jpg": {
+  "width": 1920,
+  "height": 1280,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "/fotos/petermaennchen.jpg": {
+  "width": 950,
+  "height": 1052,
+  "breiten": [
+   480,
+   950
+  ]
+ },
+ "/fotos/pinnower-see.jpg": {
+  "width": 1920,
+  "height": 1440,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "/fotos/raps.jpg": {
+  "width": 1920,
+  "height": 1280,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "/fotos/see-godern.jpg": {
+  "width": 1920,
+  "height": 1323,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "/fotos/see-insel.jpg": {
+  "width": 1024,
+  "height": 768,
+  "breiten": [
+   480,
+   960,
+   1024
+  ]
+ },
+ "/fotos/see-ufer.jpg": {
+  "width": 1024,
+  "height": 768,
+  "breiten": [
+   480,
+   960,
+   1024
+  ]
+ },
+ "/fotos/weg.jpg": {
+  "width": 1920,
+  "height": 1280,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ }
+}

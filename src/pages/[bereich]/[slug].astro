@@ -1,0 +1,10 @@
+---
+import Seite from '../../views/Seite.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const seiten = await getCollection('seiten');
+  return seiten.map((de) => ({ params: { bereich: de.data.bereich, slug: de.id }, props: { de } }));
+}
+---
+<Seite lang="de" de={Astro.props.de} />

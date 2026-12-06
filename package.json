@@ -1,0 +1,20 @@
+{
+  "name": "pinnow-godern-site",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "import": "node scripts/import-muell.mjs && node scripts/import-bus.mjs",
+    "prebuild": "npm run fotos && npm run import",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "fotos": "node scripts/fotos.mjs"
+  },
+  "devDependencies": {
+    "astro": "^5.13.0",
+    "pagefind": "^1.6.0"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  }
+}

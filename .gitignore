@@ -1,0 +1,11 @@
+.env
+.DS_Store
+node_modules/
+dist/
+.astro/
+public/fotos/w/
+
+# Rohmaterial der Altseiten und fremde Fotos: nur lokal, Rechte ungeklärt, Repo ist öffentlich.
+research/assets/
+research/quellen/
+research/*.log

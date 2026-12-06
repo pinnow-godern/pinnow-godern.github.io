@@ -1,0 +1,810 @@
+{
+ "stand": "2026-12-06T11:18:20.931Z",
+ "quelle": "https://lwl.wastebox.gemos-management.de/Gemos/WasteBox/Frontend/TourSchedule/Embedded/Name/2026/",
+ "termine": {
+  "pinnow": [
+   {
+    "datum": "2026-12-07",
+    "art": "papier"
+   },
+   {
+    "datum": "2026-12-11",
+    "art": "gelb"
+   },
+   {
+    "datum": "2026-12-14",
+    "art": "bio"
+   },
+   {
+    "datum": "2026-12-18",
+    "art": "rest"
+   },
+   {
+    "datum": "2026-12-24",
+    "art": "gelb"
+   },
+   {
+    "datum": "2026-12-28",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-01-02",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-01-04",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-01-08",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-01-11",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-01-15",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-01-22",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-01-25",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-01-29",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-02-01",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-02-05",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-02-08",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-02-12",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-02-17",
+    "art": "schadstoff",
+    "zeit": "09:45"
+   },
+   {
+    "datum": "2027-02-19",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-02-22",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-02-26",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-03-01",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-03-05",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-03-09",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-03-13",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-03-19",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-03-22",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-03-27",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-03-30",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-04-03",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-04-05",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-04-09",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-04-16",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-04-19",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-04-23",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-04-26",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-04-30",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-05-03",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-05-08",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-05-14",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-05-18",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-05-22",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-05-24",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-05-28",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-05-31",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-06-04",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-06-11",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-06-14",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-06-18",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-06-21",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-06-25",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-06-28",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-07-02",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-07-09",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-07-12",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-07-16",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-07-19",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-07-23",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-07-26",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-07-30",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-08-06",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-08-07",
+    "art": "schadstoff",
+    "zeit": "14:00"
+   },
+   {
+    "datum": "2027-08-09",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-08-13",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-08-16",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-08-20",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-08-23",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-08-27",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-09-03",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-09-06",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-09-10",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-09-13",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-09-17",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-09-20",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-09-24",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-10-01",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-10-04",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-10-08",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-10-11",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-10-15",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-10-18",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-10-22",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-10-29",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-11-01",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-11-05",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-11-08",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-11-12",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-11-15",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-11-19",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-11-26",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-11-29",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-12-03",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-12-06",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-12-10",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-12-13",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-12-17",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-12-24",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-12-27",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-12-31",
+    "art": "rest"
+   }
+  ],
+  "godern": [
+   {
+    "datum": "2026-12-09",
+    "art": "papier"
+   },
+   {
+    "datum": "2026-12-10",
+    "art": "bio"
+   },
+   {
+    "datum": "2026-12-17",
+    "art": "gelb"
+   },
+   {
+    "datum": "2026-12-18",
+    "art": "rest"
+   },
+   {
+    "datum": "2026-12-23",
+    "art": "bio"
+   },
+   {
+    "datum": "2026-12-31",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-01-05",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-01-06",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-01-07",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-01-14",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-01-19",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-01-21",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-01-28",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-02-02",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-02-03",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-02-04",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-02-11",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-02-16",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-02-16",
+    "art": "schadstoff",
+    "zeit": "13:30"
+   },
+   {
+    "datum": "2027-02-18",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-02-25",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-03-02",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-03-03",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-03-04",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-03-12",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-03-16",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-03-18",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-03-25",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-03-31",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-04-01",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-04-02",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-04-08",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-04-13",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-04-15",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-04-22",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-04-27",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-04-28",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-04-29",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-05-07",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-05-11",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-05-13",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-05-21",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-05-25",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-05-26",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-05-27",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-06-03",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-06-08",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-06-10",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-06-17",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-06-22",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-06-23",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-06-24",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-07-01",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-07-06",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-07-08",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-07-15",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-07-20",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-07-21",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-07-22",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-07-29",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-08-03",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-08-03",
+    "art": "schadstoff",
+    "zeit": "08:45"
+   },
+   {
+    "datum": "2027-08-05",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-08-12",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-08-17",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-08-18",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-08-19",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-08-26",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-08-31",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-09-02",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-09-09",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-09-14",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-09-15",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-09-16",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-09-23",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-09-28",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-09-30",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-10-07",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-10-12",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-10-13",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-10-14",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-10-21",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-10-26",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-10-28",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-11-04",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-11-09",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-11-10",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-11-11",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-11-18",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-11-23",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-11-25",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-12-02",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-12-07",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-12-08",
+    "art": "papier"
+   },
+   {
+    "datum": "2027-12-09",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-12-16",
+    "art": "gelb"
+   },
+   {
+    "datum": "2027-12-21",
+    "art": "rest"
+   },
+   {
+    "datum": "2027-12-23",
+    "art": "bio"
+   },
+   {
+    "datum": "2027-12-30",
+    "art": "gelb"
+   }
+  ]
+ }
+}
