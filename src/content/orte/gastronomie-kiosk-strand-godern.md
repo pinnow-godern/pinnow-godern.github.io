@@ -7,5 +7,8 @@ geo: "53.6190,11.5395"
 telefon: "0176 30603849"
 email: alexas-inselblick@gmx.de
 status: entwurf
+bild: "/fotos/boote-godern.jpg"
+bildnachweis: "© Gemeinde Pinnow"
+bildlink: "https://www.gemeinde-pinnow.de"
 ---
 

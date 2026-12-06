@@ -85,6 +85,15 @@
    940
   ]
  },
+ "/fotos/kirche-goerslow.jpg": {
+  "width": 1536,
+  "height": 2048,
+  "breiten": [
+   480,
+   960,
+   1536
+  ]
+ },
  "/fotos/kirche-winter.jpg": {
   "width": 940,
   "height": 705,
@@ -152,6 +161,15 @@
    1600
   ]
  },
+ "/fotos/raben-steinfeld.jpg": {
+  "width": 1920,
+  "height": 1440,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
  "/fotos/raps.jpg": {
   "width": 1920,
   "height": 1280,
@@ -169,6 +187,15 @@
    940
   ]
  },
+ "/fotos/schweriner-schloss.jpg": {
+  "width": 1920,
+  "height": 1171,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
  "/fotos/see-godern.jpg": {
   "width": 1920,
   "height": 1323,
@@ -179,6 +206,15 @@
   ]
  },
  "/fotos/see-insel.jpg": {
+  "width": 1024,
+  "height": 768,
+  "breiten": [
+   480,
+   960,
+   1024
+  ]
+ },
+ "/fotos/see-schilf.jpg": {
   "width": 1024,
   "height": 768,
   "breiten": [

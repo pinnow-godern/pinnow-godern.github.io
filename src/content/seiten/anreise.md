@@ -2,6 +2,9 @@
 title: Anreise
 bereich: zu-gast
 order: 30
+bild: /fotos/weg.jpg
+bildnachweis: "Harald Hoyer · CC BY-SA 2.0"
+bildlink: https://commons.wikimedia.org/wiki/File:Path_to_heaven_(7175552784).jpg
 teaser: Zehn Kilometer südöstlich von Schwerin. Mit dem Auto über die B321, mit dem Bus 124 ab Schwerin Hauptbahnhof, mit dem Rad über Raben Steinfeld.
 geo: "53.6024,11.5475"
 verwandt: [baden, busfahrplan]
