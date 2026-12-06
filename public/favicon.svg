@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#24533e"/><path d="M6 44c8-5 14-5 20 0s12 5 20 0 10-4 12-3v17H6z" fill="#2c6e8f"/><path d="M18 40 32 14l14 26z" fill="#f8f6f1"/><circle cx="32" cy="27" r="3.4" fill="#a4472f"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#24533e"/>
+  <!-- Pinnower See -->
+  <path d="M0 49c7-3.5 12-3.5 18 0s11 3.5 16 0 11-3.5 16 0 10 3.5 14 0v15H0z" fill="#2c6e8f"/>
+  <g transform="translate(2.5 0)">
+  <!-- Körper: grüner Rock -->
+  <path d="M21 50c0-8 4-12 10-12s10 4 10 12z" fill="#3f8a5a"/>
+  <!-- Arm mit Laterne -->
+  <path d="M38 42l7-3" stroke="#3f8a5a" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M46 36v3" stroke="#f8f6f1" stroke-width="1.8"/>
+  <rect x="43" y="39" width="6.5" height="8.5" rx="1.6" fill="#f6c445" stroke="#f8f6f1" stroke-width="1.4"/>
+  <!-- Spitzhut mit Feder -->
+  <path d="M19 25 30 4l11 21z" fill="#c4442e"/>
+  <path d="M36 15c3-6 8-8 12-8-2 3-5 7-9 11z" fill="#f8f6f1"/>
+  <rect x="17" y="23" width="26" height="5" rx="2.5" fill="#8f2f20"/>
+  <!-- Gesicht und Bart -->
+  <circle cx="30" cy="31.5" r="6.5" fill="#f1d3b3"/>
+  <path d="M23.4 32.5c1 7.5 4.2 11 6.6 11s5.6-3.5 6.6-11c-2.1 2-4.3 2.8-6.6 2.8s-4.5-.8-6.6-2.8z" fill="#f8f6f1"/>
+  <circle cx="30" cy="34.2" r="1.3" fill="#e0b48f"/><circle cx="27.6" cy="30.6" r="1.4" fill="#1f3b2c"/><circle cx="32.4" cy="30.6" r="1.4" fill="#1f3b2c"/>
+  </g>
+</svg>
