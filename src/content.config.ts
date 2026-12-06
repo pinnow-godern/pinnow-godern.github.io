@@ -89,6 +89,8 @@ const vereine = defineCollection({
     kontakt: z.string().optional(),
     web: z.string().optional(),
     geo: z.string().optional(),
+    bild: z.string().optional(),
+    bildnachweis: z.string().optional(),
     webname: z.string().optional(),
     order: z.number().default(50),
     en: z.object({ name: z.string().optional(), kurz: z.string().optional(), webname: z.string().optional() }).optional(),

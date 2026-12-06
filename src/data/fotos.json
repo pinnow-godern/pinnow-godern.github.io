@@ -68,6 +68,14 @@
    1600
   ]
  },
+ "/fotos/gasthaus-petersberg.jpg": {
+  "width": 940,
+  "height": 705,
+  "breiten": [
+   480,
+   940
+  ]
+ },
  "/fotos/geologisches-museum.jpg": {
   "width": 1091,
   "height": 820,
@@ -176,6 +184,24 @@
   "breiten": [
    480,
    950
+  ]
+ },
+ "/fotos/pinno-anlage.jpg": {
+  "width": 1672,
+  "height": 941,
+  "breiten": [
+   480,
+   960,
+   1600
+  ]
+ },
+ "/fotos/pinno-food.jpg": {
+  "width": 1280,
+  "height": 854,
+  "breiten": [
+   480,
+   960,
+   1280
   ]
  },
  "/fotos/pinnower-see.jpg": {
@@ -307,6 +333,23 @@
   "breiten": [
    480,
    800
+  ]
+ },
+ "/fotos/strand-godern.jpg": {
+  "width": 846,
+  "height": 473,
+  "breiten": [
+   480,
+   846
+  ]
+ },
+ "/fotos/tennis-pinnow.jpg": {
+  "width": 1600,
+  "height": 900,
+  "breiten": [
+   480,
+   960,
+   1600
   ]
  },
  "/fotos/weg.jpg": {

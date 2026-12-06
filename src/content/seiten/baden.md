@@ -7,9 +7,9 @@ geo: "53.6190,11.5395"
 fakten: ["Kiosk täglich 12–19 Uhr", "Sommerferien 11–20 Uhr"]
 verwandt: [pinnower-see, anreise]
 status: entwurf
-bild: /fotos/see-godern.jpg
-bildnachweis: "Wolfried Paetzold, Bundesarchiv · CC BY-SA 3.0 de"
-bildlink: "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0502-020,_Pinnower_See,_CDU-B%C3%BCrgermeisterin,_Gemeindeschwester.jpg"
+bild: "/fotos/strand-godern.jpg"
+bildnachweis: "© Gemeinde Pinnow"
+bildlink: "https://gemeinde-pinnow.orts.app/strand-in-godern-es-ist-viel-geschafft-aber-noch-nicht-alles_UEA"
 ---
 Der Goderner Strand ist die Badestelle der Gemeinde am Pinnower See. Das Wasser ist klar, der See Trinkwasserschutzgebiet, Motorboote gibt es keine. Ein Saisonparkplatz liegt am Ortsrand.
 
