@@ -8,5 +8,6 @@ telefon: "03860 515"
 status: entwurf
 bild: /fotos/salon-heike.jpg
 bildnachweis: "© Gemeinde Pinnow"
+geo: "53.60551,11.54797"
 ---
 

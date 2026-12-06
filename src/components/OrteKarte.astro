@@ -14,6 +14,7 @@ const KAT = {
   gastronomie: { de: 'Essen & Trinken', en: 'Food & drink', farbe: '#c8662a' },
   unterkunft: { de: 'Übernachten', en: 'Places to stay', farbe: '#7a3f9a' },
   gewerbe: { de: 'Gewerbe', en: 'Businesses', farbe: '#6b6b6b' },
+  vereine: { de: 'Vereine & Sport', en: 'Clubs & sports', farbe: '#c2185b' },
 } as const;
 const ziel = { ausflug: 'entdecken', gastronomie: 'zu-gast', unterkunft: 'zu-gast', gewerbe: 'gewerbe' } as const;
 const punkte: any[] = [];
@@ -30,6 +31,10 @@ for (const o of await getCollection('orte', (o) => !!o.data.geo)) {
   const k = o.data.typ as keyof typeof ziel;
   if (!ziel[k]) continue;
   punkte.push({ lat, lon, kat: k, name: tx(lang, o.data, 'name'), kurz: tx(lang, o.data, 'kurz') ?? '', href: `${url(lang, ziel[k])}#${o.id}` });
+}
+for (const v of await getCollection('vereine', (v) => !!v.data.geo)) {
+  const [lat, lon] = v.data.geo!.split(',').map(Number);
+  punkte.push({ lat, lon, kat: 'vereine', name: v.data.name, kurz: v.data.kurz ?? '', href: `${url(lang, 'dorfleben')}#${v.id}` });
 }
 punkte.sort((a, b) => a.name.localeCompare(b.name, 'de'));
 const kats = Object.fromEntries(Object.entries(KAT).map(([k, v]) => [k, { name: en ? v.en : v.de, farbe: v.farbe }]));
